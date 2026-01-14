@@ -1,0 +1,32 @@
+{
+  "name": "blitz-domain-to-linkedin",
+  "version": "1.0.0",
+  "description": "Enrich company domains with LinkedIn URLs using Blitz API",
+  "main": "domain-to-linkedin-url.js",
+  "scripts": {
+    "start": "node domain-to-linkedin-url.js",
+    "example:single": "node domain-to-linkedin-url.js --domain \"blitz-agency.com\"",
+    "example:csv": "node domain-to-linkedin-url.js --input \"example.csv\" --column \"domain\"",
+    "example:txt": "node domain-to-linkedin-url.js --input \"example.txt\""
+  },
+  "keywords": [
+    "linkedin",
+    "enrichment",
+    "blitz-api",
+    "company-data",
+    "domain-lookup",
+    "data-enrichment"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/M-Ali-Raza-dev/Domain-to-Linkedin-URL.git"
+  },
+  "bugs": {
+    "url": "https://github.com/M-Ali-Raza-dev/Domain-to-Linkedin-URL/issues"
+  }
+}

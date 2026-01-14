@@ -1,0 +1,2 @@
+$env:BLITZ_API_KEY="YOUR_KEY_HERE"
+node domain-to-linkedin-url.js --domain "https://www.blitz-agency.com"
